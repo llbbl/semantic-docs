@@ -82,7 +82,7 @@
     "@vitest/coverage-v8": "^5.1.0",
     "@vitest/ui": "^5.1.0",
     "happy-dom": "^21.0.4",
-    "knip": "6.44.1",
+    "knip": "6.48.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
